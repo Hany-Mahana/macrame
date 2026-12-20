@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="خيوط الروح - منتجات مكرمية مصنوعة يدوياً بحب واهتمام بالتفاصيل">
+    <title>خيوط الروح | KHYOOT AL ROOH</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="#" class="brand">
+            <img src="images/logo.png" alt="شعار خيوط الروح">
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">الرئيسية</a>
+            <a href="#categories">التصنيفات</a>
+            <a href="#products">منتجاتنا</a>
+            <a href="#about">عن المتجر</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-button" id="cartButton">
+                <span>السلة</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="menu-button" id="menuButton" aria-label="فتح القائمة">
+                ☰
+            </button>
+        </div>
+
+    </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">صناعة يدوية بحب ❤️</span>
+
+        <h1>
+            كل عقدة حكاية..<br>
+            وكل خيط له روح
+        </h1>
+
+        <p>
+            اكتشف عالم المكرميات المصنوعة يدوياً،
+            واجعل منزلك أكثر دفئاً وأناقة.
+        </p>
+
+        <a href="#products" class="main-button">اكتشف منتجاتنا</a>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features container">
+    <div class="feature">
+        <span>✦</span>
+        <h3>صناعة يدوية</h3>
+        <p>كل قطعة مصنوعة بعناية</p>
+    </div>
+
+    <div class="feature">
+        <span>♡</span>
+        <h3>جودة واهتمام</h3>
+        <p>نهتم بأدق التفاصيل</p>
+    </div>
+
+    <div class="feature">
+        <span>✧</span>
+        <h3>تصميم مميز</h3>
+        <p>لمسات تضيف جمالاً لمنزلك</p>
+    </div>
+</section>
+
+<!-- Categories -->
+<section class="section container" id="categories">
+    <div class="section-heading">
+        <span>اكتشف تشكيلتنا</span>
+        <h2>تسوق حسب التصنيف</h2>
+        <p>اختر القطعة التي تناسب ذوقك</p>
+    </div>
+
+    <div class="category-grid">
+        <button class="category-card" data-category="ديكورات">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700" alt="ديكورات">
+            <span>ديكورات منزلية</span>
+        </button>
+
+        <button class="category-card" data-category="تعليقات حائط">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="ديكورات حائط">
+            <span>تعليقات حائط</span>
+        </button>
+
+        <button class="category-card" data-category="إكسسوارات">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=700" alt="إكسسوارات">
+            <span>إكسسوارات</span>
+        </button>
+    </div>
+</section>
+
+<!-- Products -->
+<section class="section products-section" id="products">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>اختياراتنا لك</span>
+            <h2>منتجاتنا المميزة</h2>
+            <p>قطع فريدة صنعت بحب لتناسب ذوقك</p>
+        </div>
+
+        <div class="product-tools">
+            <input type="search" id="searchInput" placeholder="ابحث عن منتج...">
+
+            <select id="categoryFilter">
+                <option value="الكل">كل المنتجات</option>
+                <option value="ديكورات">ديكورات</option>
+                <option value="تعليقات حائط">تعليقات حائط</option>
+                <option value="إكسسوارات">إكسسوارات</option>
+            </select>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+    </div>
+</section>
+
+<!-- About -->
+<section class="about-section" id="about">
+    <div class="container about-content">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="ديكور منزلي">
+        </div>
+
+        <div class="about-text">
+            <span class="eyebrow">قصتنا</span>
+            <h2>كل قطعة لها حكاية</h2>
+
+            <p>
+                في خيوط الروح نؤمن أن الجمال يكمن في التفاصيل الصغيرة.
+                لذلك نقدم منتجات مكرمية مصنوعة يدوياً بحب،
+                لنضيف لمسة دافئة ومميزة إلى كل مكان.
+            </p>
+
+            <a href="#products" class="main-button">تسوق الآن</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section container">
+    <div class="section-heading">
+        <span>آراء عملائنا</span>
+        <h2>ماذا يقول عملاؤنا؟</h2>
+    </div>
+
+    <div class="reviews-grid">
+        <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>القطعة جميلة جداً والتفاصيل رائعة، شكراً ليكم.</p>
+            <h4>عميلتنا سارة</h4>
+        </article>
+
+        <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>الجودة ممتازة والتغليف جميل جداً.</p>
+            <h4>عميلنا أحمد</h4>
+        </article>
+
+        <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>منتجات مميزة فعلاً وهطلب منكم تاني.</p>
+            <h4>عميلتنا مريم</h4>
+        </article>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+    <div class="container">
+        <h2>خليك قريب من عالمنا</h2>
+        <p>تابع جديد منتجات خيوط الروح</p>
+        <a href="#contact" class="main-button light-button">تواصل معنا</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer" id="contact">
+    <div class="container footer-grid">
+
+        <div>
+            <h2>خيوط الروح</h2>
+            <p>كل عقدة حكاية.. وكل خيط له روح.</p>
+        </div>
+
+        <div>
+            <h3>روابط سريعة</h3>
+            <a href="#home">الرئيسية</a>
+            <a href="#products">المنتجات</a>
+            <a href="#about">عن المتجر</a>
+        </div>
+
+        <div>
+            <h3>تواصل معنا</h3>
+            <p>يمكنك إضافة رقم واتساب المتجر هنا.</p>
+            <p>الجنيه المصري EGP</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        جميع الحقوق محفوظة © خيوط الروح 2026
+    </div>
+</footer>
+
+<!-- Cart Drawer -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+        <h2>سلة مشترياتك</h2>
+        <button id="closeCart" aria-label="إغلاق السلة">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+        <div class="total-row">
+            <span>الإجمالي:</span>
+            <strong id="cartTotal">0 ج.م</strong>
+        </div>
+
+        <button class="main-button checkout-button" id="checkoutButton">
+            إتمام الطلب
+        </button>
+    </div>
+</aside>
+
+<!-- Checkout Modal -->
+<div class="modal" id="checkoutModal">
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeCheckout">✕</button>
+
+        <h2>إتمام طلبك</h2>
+        <p>من فضلك أدخل بيانات التوصيل</p>
+
+        <form id="checkoutForm">
+
+            <label for="customerName">الاسم بالكامل</label>
+            <input id="customerName" name="name" required minlength="3" maxlength="80">
+
+            <label for="customerPhone">رقم الهاتف</label>
+            <input id="customerPhone" name="phone" type="tel" required maxlength="20">
+
+            <label for="customerAddress">العنوان بالتفصيل</label>
+            <textarea id="customerAddress" name="address" required maxlength="500"></textarea>
+
+            <label for="customerNotes">ملاحظات (اختياري)</label>
+            <textarea id="customerNotes" name="notes" maxlength="300"></textarea>
+
+            <div class="payment-info">
+                طريقة الدفع: الدفع عند الاستلام
+            </div>
+
+            <div class="checkout-total">
+                الإجمالي: <strong id="checkoutTotal">0 ج.م</strong>
+            </div>
+
+            <button type="submit" class="main-button submit-order">
+                تأكيد الطلب
+            </button>
+
+        </form>
+
+        <div id="orderMessage" class="order-message" aria-live="polite"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
